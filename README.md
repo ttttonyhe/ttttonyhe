@@ -4,7 +4,7 @@
 - :brain: [Nexus →](https://github.com/zju-abclab/NEXUS), Private LLM inference via fully homomorphic encryption.
 - :coin: [Lookahead →](https://github.com/zju-abclab/LookAhead), Adversarial EVM smart contract classifier.
 - :waning_crescent_moon: [Retrograde Labs →](https://inretrograde.io), Building trustworthy AI:
-  - :microscope: [Lune Research →](https://luneresearch.com), Knowledge grounding for AI research.
+  - :microscope: [Lune Research →](https://luneresearch.com) / [Merch →](https://hoverstone.store), Knowledge grounding for AI research.
   - :shield: [Retroguard →](https://retroguard.ai), Verifiably secure enterprise AI guardrails.
   - :balance_scale: [ProChoice →](https://prochoice.industries), Private/live, contamination-free LLM benchmarks.
 - :studio_microphone: [Snapod →](https://www.snapodcast.com), Platform-as-a-service for independent podcasters.
